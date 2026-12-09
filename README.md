@@ -8,8 +8,6 @@ A mobile and web app for tracking skin over time. You take or upload a face phot
 
 I wanted to build a full app flow for a skincare tracker: capture, results, history and suggestions. I built the interface and data handling first. Real computer vision comes later.
 
-My earlier version of this README described a Python and OpenCV app with a Flask dashboard. That is not what is in this repo. This repo is a React Native app, and I have rewritten the README to match it.
-
 ## Features
 
 - Take a photo with the camera or pick one from the photo library
